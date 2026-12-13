@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Management System</h1>
+    <p>Student Registration and Records Management</p>
+</header>
+
+<div class="container">
+
+    <section class="form-section">
+        <h2 id="formTitle">Register New Student</h2>
+
+        <form id="studentForm">
+
+            <input type="hidden" id="studentId">
+
+            <div class="form-group">
+                <label>Registration Number</label>
+                <input type="text" id="registrationNumber"
+                       placeholder="Enter Registration Number" required>
+            </div>
+
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" id="firstName"
+                       placeholder="Enter First Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" id="lastName"
+                       placeholder="Enter Last Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="phoneNumber"
+                       placeholder="Enter Phone Number" required>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" id="submitBtn">
+                    Register Student
+                </button>
+
+                <button type="button" id="cancelBtn"
+                        class="cancel-btn" hidden>
+                    Cancel
+                </button>
+            </div>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="table-section">
+        <h2>Registered Students</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Registration No.</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email Address</th>
+                        <th>Phone Number</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
